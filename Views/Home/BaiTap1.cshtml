@@ -1,0 +1,48 @@
+@{
+    ViewData["Title"] = "Bài Tập 1 - Giới thiệu";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-lg border-0" style="border-radius: 15px; overflow: hidden;">
+                <div class="card-header bg-success text-white p-4">
+                    <h2 class="text-center mb-0 fw-bold">Bài Tập 1</h2>
+                </div>
+                <div class="card-body p-0">
+                    <div class="row g-0">
+                        <!-- Left Side: Student Info -->
+                        <div class="col-md-5 bg-light p-5 border-end">
+                            <div class="mb-4">
+                                <label class="text-muted small text-uppercase fw-bold">Họ tên</label>
+                                <p class="fs-4 fw-bold text-dark mb-0">@ViewBag.HoTen</p>
+                            </div>
+                            <div class="mb-0">
+                                <label class="text-muted small text-uppercase fw-bold">MSSV</label>
+                                <p class="fs-4 fw-bold text-success mb-0">@ViewBag.MSSV</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Right Side: Intro -->
+                        <div class="col-md-7 p-5 text-center d-flex flex-column align-items-center justify-content-center">
+                            <div class="mb-3">
+                                <i class="bi bi-person-bounding-box text-success" style="font-size: 5rem;"></i>
+                            </div>
+                            <h4 class="fw-bold">Giới thiệu bản thân</h4>
+                            <p class="text-muted">Chào mừng các bạn đến với trang giới thiệu của tôi. Đây là bài tập thực hành ASP.NET Core MVC.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Footer -->
+                <div class="card-footer bg-dark text-white p-3 text-center border-0">
+                    <span class="opacity-75">@("@")copyright @ViewBag.HoTen - @ViewBag.Nam</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card { transition: all 0.3s ease; }
+    .card:hover { transform: scale(1.02); }
+</style>
